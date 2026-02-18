@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <template>
   <div>
     <nav>
@@ -8,4 +9,12 @@
 
     <router-view />
   </div>
+=======
+<script setup>
+import LiveSearch from './components/LiveSearch.vue'
+</script>
+
+<template>
+  <LiveSearch />
+>>>>>>> dadc6c1b901ddebbd7177b336fda2561087fdab8
 </template>
